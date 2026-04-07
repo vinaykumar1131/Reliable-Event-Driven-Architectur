@@ -1,0 +1,48 @@
+# Node.js dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files
+
+
+# Logs
+logs/
+*.log
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.override.yml
+**/docker-compose.override.yml
+*.docker
+docker-data/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Build outputs
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# MongoDB local data (if any)
+mongo_data/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Optional: debug files
+*.swp
+*.swo

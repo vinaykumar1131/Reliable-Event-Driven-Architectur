@@ -1,0 +1,8 @@
+
+export const EVENT_TYPES = {
+  USER_REGISTERED: 'USER_REGISTERED'
+};
+export const OUTBOX_STATUS = {
+  PENDING: 'PENDING',
+  SENT: 'SENT'
+};
